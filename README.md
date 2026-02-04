@@ -2,6 +2,11 @@
 
 A modern Flutter application for browsing movies and booking cinema tickets, powered by The Movie Database (TMDb) API.
 
+## 📥 Download & Demo
+
+- **📹 [Watch Demo Video](https://drive.google.com/file/d/1OPfh-Cr92npPtoLfNeEV-kFUIriNYcjK/view?usp=drivesdk)** - See the app in action
+- **📱 [Download APK](https://drive.google.com/file/d/1A6a8kgdShBkRrqP5WGaM76oWKmzNZGF9/view?usp=sharing)** - Install and try it yourself
+
 ## ✨ Features
 
 ### Core Features
